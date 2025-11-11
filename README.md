@@ -1,6 +1,6 @@
 # Inventory Management System in PHP
 
-An advanced **Warehouse Inventory Management System** built with **PHP and MySQL**.
+A **Warehouse Inventory Management System** built with **PHP and MySQL**.
 This project helps manage products, categories, users, and sales records through an interactive web interface. It supports multiple user roles — **Admin**, **Special User**, and **Employee** — each with specific access rights.
 
 ---
@@ -26,7 +26,7 @@ This project helps manage products, categories, users, and sales records through
 | **Language Used**           | PHP                         |
 | **Database**                | MySQL                       |
 | **Recommended PHP Version** | 5.6.3                       |
-| **Developer**               | Siamon Hasan                |
+| **Developer**               | P Kushal                    |
 | **Type**                    | Web Application             |
 
 ---
@@ -76,7 +76,7 @@ http://localhost/InventorySystem_PHP
 ## 🏁 License
 
 Open-source for educational purposes only.
-Credit: **Siamon Hasan**
+Credit: **P Kushal**
 
 ---
 
